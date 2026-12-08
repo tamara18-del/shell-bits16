@@ -1,0 +1,6 @@
+[user]
+	name = Tamara Das
+	email = tamara18-del@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
